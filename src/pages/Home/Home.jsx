@@ -3,7 +3,7 @@ import React from 'react';
 const Home = () => {
     return (
         <div>
-            home
+            <p className='text-4xl'>home</p>
         </div>
     );
 };
